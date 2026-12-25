@@ -1,0 +1,11 @@
+google-genai
+tavily-python
+beautifulsoup4
+requests
+python-dotenv
+langchain
+langgraph
+langchain-google-genai
+flask
+gunicorn
+rich
